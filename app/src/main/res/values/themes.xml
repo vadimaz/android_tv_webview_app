@@ -1,0 +1,10 @@
+<resources>
+
+    <style name="Theme.AndroidTVWebViewApp" parent="Theme.Material3.DayNight.NoActionBar" />
+
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="postSplashScreenTheme">@style/Theme.AndroidTVWebViewApp</item>
+    </style>
+</resources>
